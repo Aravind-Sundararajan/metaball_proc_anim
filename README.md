@@ -9,9 +9,13 @@ creature is something that thinks, walks, and exists whether or not anyone is lo
 
 ## Quick start
 
+Tooling is [mise](https://mise.jdx.dev) (pins Python and uv) and [uv](https://docs.astral.sh/uv/)
+(dependencies and environment).
+
 ```bash
-poetry install
-poetry run mesh-xml
+mise install   # Python + uv, per mise.toml
+uv sync
+uv run mesh-xml
 ```
 
 Opens the editor on `examples/chubby_worm.xml`, or on any path given as the first
@@ -139,15 +143,15 @@ The history is in git if you want it. What holds today is what `tests/` asserts.
 ## Development
 
 ```bash
-poetry run pytest -q
+uv run pytest -q
 ```
 
 ```bash
-poetry run ruff check .
+uv run ruff check .
 ```
+
+The same are available as mise tasks: `mise run sync`, `run`, `test`, `lint`.
 
 `examples/` holds authored rigs, every one a v3 document that carries its own gait —
 open it, press Play, it moves. `tests/data/` holds fixtures, including one deliberately
 kept in the pre-versioning coordinate format as a regression case for the legacy reader.
-The retired original application is recoverable at the baseline commit:
-`git show ec05cdf:main.py`.

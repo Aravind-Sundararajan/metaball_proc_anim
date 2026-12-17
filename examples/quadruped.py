@@ -4,8 +4,8 @@ The whole stack in one file: a chunk graph, a gait built from four
 :class:`FootholdPicker` / :class:`LimbIK` pairs, a free-swinging tail on
 :class:`SpineFollow`, the visual smoothing layer, and the SDF raymarcher.
 
-    poetry run python examples/quadruped.py          # headless, prints what it did
-    poetry run python examples/quadruped.py --gui    # opens the editor on it
+    uv run python examples/quadruped.py          # headless, prints what it did
+    uv run python examples/quadruped.py --gui    # opens the editor on it
 
 Three things here are easy to get wrong and worth copying rather than
 rediscovering.

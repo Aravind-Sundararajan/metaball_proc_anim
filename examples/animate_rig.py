@@ -1,7 +1,7 @@
 """Animate any rig file without knowing anything about it in advance.
 
-    poetry run python examples/animate_rig.py examples/chubby_worm.xml
-    poetry run python examples/animate_rig.py examples/chubby_worm.xml --gui
+    uv run python examples/animate_rig.py examples/chubby_worm.xml
+    uv run python examples/animate_rig.py examples/chubby_worm.xml --gui
 
 The quadruped example wires controllers to chunk ids it chose itself, which only
 works because it built the body. A file made by someone else is just a graph, so

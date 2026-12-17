@@ -1,0 +1,19 @@
+[tools]
+python = "3.12"
+uv = "latest"
+
+[tasks.sync]
+description = "Install dependencies"
+run = "uv sync"
+
+[tasks.run]
+description = "Open the editor"
+run = "uv run mesh-xml"
+
+[tasks.test]
+description = "Run the test suite"
+run = "uv run pytest -q"
+
+[tasks.lint]
+description = "Lint with ruff"
+run = "uv run ruff check ."
